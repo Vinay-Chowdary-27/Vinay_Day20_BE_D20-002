@@ -1,0 +1,24 @@
+{
+  "name": "vinay_day20_be-002",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "directories": {
+    "doc": "docs"
+  },
+  
+  "scripts": {
+    "backup": "node scripts/backup.js",
+    "restore": "node scripts/restore.js",
+    "health": "node scripts/dbHealth.js"
+  },
+
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "pg": "^8.22.0"
+  }
+}
